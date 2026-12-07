@@ -61,10 +61,10 @@ function useScrollFrame(fn, deps){
 const T = {
   en: {
     dir:"ltr", name:"Moath Alnajem", nameLines:["Moath","Alnajem"], skip:"Skip to content", sep:", ",
-    nav:{ about:"About", journey:"Journey", work:"Work", skills:"Skills", credentials:"Certifications", contact:"Contact" },
+    nav:{ about:"About", journey:"Journey", security:"Security", work:"Work", skills:"Skills", credentials:"Certifications", contact:"Contact" },
     ui:{ menu:"Open menu", close:"Close menu", lang:"Language", copy:"Copy", copied:"Copied", cvSaved:"CV saved", cvOpen:"Download isn't available here. Tap again to open the PDF.", prev:"Previous screen", next:"Next screen", enlarge:"Enlarge", closeLb:"Close", of:"of", scroll:"Scroll", visit:"Visit website", openProfile:"Open profile" },
     hero:{
-      loc:"Dhahran, Saudi Arabia", title:"IT Support Specialist",
+      loc:"Dhahran, Saudi Arabia", title:"IT Support & Data Security",
       quote:"Building reliable technology today. Exploring the networks and security of tomorrow.",
       work:"Explore my work", cv:"Download CV", contact:"Contact me",
       photoAlt:"Moath Alnajem, professional portrait", caption:"Moath Alnajem, Dhahran",
@@ -75,22 +75,31 @@ const T = {
       facts:[["Degree","Bachelor's in Information Technology, PMU, 2025"],["Based in","Dhahran, Saudi Arabia"],["Languages","Arabic, English"],["In IT since","April 2022"]],
     },
     journey:{
-      title:"Career journey", lead:"Four IT roles since 2022, from frontline support to Microsoft 365 administration.",
+      title:"Career journey", lead:"Four IT roles since 2022, from frontline support and Microsoft 365 administration to data security.",
       current:"Current role",
       items:[
-        { key:"lamsat", role:"IT Support Specialist", org:"Lamsat Al Aziziyah Trading Establishment", place:"", when:"Present", big:"Now", now:true,
-          bullets:["Support POS systems and provide day-to-day technical support.","Troubleshoot hardware and software issues.","Support network connectivity and resolve connection problems.","Manage inventory systems and organize data in Excel.","Prepare operational documentation and reports."] },
+        { key:"lamsat", role:"Data Security Specialist", org:"Lamsat Al Aziziyah Trading Establishment", place:"", when:"Jul 2026 – Present", big:"Now", now:true,
+          bullets:["Manage user accounts and assign role-based permissions using the principle of least privilege.","Secure the store network and devices by protecting Wi‑Fi, enforcing password policies, and applying updates and patches.","Back up sales and inventory data regularly and test that it can be restored.","Diagnose and resolve point-of-sale hardware, software, and network issues, including remote support via AnyDesk."] },
         { key:"hayat", role:"IT Support Technician", org:"Hayat Al-Madina Contracting Establishment", place:"Khobar", when:"May 2022 – Apr 2025", big:"2022–25",
           bullets:["Delivered Tier 1 support for the organization's PC and printing infrastructure, keeping workflows running.","Resolved frontline hardware and software issues to keep staff productive.","Handled routine operational tasks, including user provisioning and IT asset inventory management."] },
-        { key:"se", role:"IT Intern", org:"Saudi Electricity Company (SE)", place:"Dammam", when:"Jun 2024 – Aug 2024", big:"2024",
+        { key:"se", role:"IT Intern", org:"Saudi Energy (formerly Saudi Electricity Company)", place:"Dammam", when:"Jun 2024 – Aug 2024", big:"2024",
           bullets:["Diagnosed and resolved PC and printer issues, keeping users working without interruption.","Provided direct hardware and software support to end users.","Contributed to the deployment of 100 new workstations in line with technical standards."] },
         { key:"qeraaty", role:"IT Specialist", org:"Qeraaty Library", place:"Khobar", when:"Apr 2022 – Dec 2023", big:"2022–23",
           bullets:["Streamlined IT support workflows and prioritized daily tasks, reducing resolution time and disruption.","Administered and supported the Microsoft 365 environment for team collaboration and cloud services.","Kept IT infrastructure and peripherals available through proactive monitoring and maintenance."] },
       ],
       vol:{ label:"Volunteering", role:"Volunteer", org:"King Abdulaziz Center for World Culture (Ithra)", place:"Dhahran", when:"2018 – Present" },
     },
+    security:{
+      title:"Cyber\u00ADsecurity", lead:"I apply security controls to store systems at work, and I'm building on that through cybersecurity training.",
+      proven:"Hands-on or completed", learning:"In progress or planned",
+      groups:[
+        { icon:"shield-check", name:"On the job", items:[["Least-privilege access control",1],["Wi‑Fi and password policies",1],["Updates and security patches",1],["Backups and recovery testing",1]] },
+        { icon:"graduation-cap", name:"Training", items:[["PenTest+ program, Tuwaiq Academy (completed)",1],["Network+ course (completed)",1]] },
+        { icon:"target", name:"Next steps", items:[["PenTest+ exam",0]] },
+      ],
+    },
     work:{
-      title:"Selected work", lead:"A graduation app, two live online stores, and an academic programming project.",
+      title:"Selected work", lead:"A graduation app and two live online stores.",
       ic:{ kicker:"University graduation project", name:"Intern Connect",
         desc:"A mobile application designed to connect university students with internship opportunities, and to let companies manage internship postings and applications.",
         mine:"My contribution focused on UI/UX design and interface development.",
@@ -100,106 +109,107 @@ const T = {
         did:["Store setup","Store configuration","Product categories","Visual content","Blog content"], screen:"My contributions" },
       qer:{ kicker:"Salla e-commerce store", name:"Qeraaty Library", logoAlt:"Qeraaty Library logo", desc:"An online store for Qeraaty Library, a licensed cultural library, built on the Salla platform. It offers books, children's programs, and seasonal camps. My work on the store:",
         did:["Store setup and configuration on Salla","Organizing categories (programs, services, camps)","Adding and updating products and programs"] },
-      java:{ kicker:"Academic programming project", name:"Java Operating Systems Simulator", desc:"A Java-based project exploring operating system concepts such as process scheduling, resource management, and memory management.",
-        tags:["Java"], sched:"Process scheduling", mem:"Memory management", res:"Resource management", time:"time", free:"free", held:"held", req:"requested",
-        note:"Concept visualization of the topics the project covers. It is not output from the simulator." },
     },
     skills:{
       title:"Skills", lead:"Proven skills come from my roles and certifications. Learning marks where I'm building next.",
       proven:"Proven", learning:"Learning",
       groups:[
-        { icon:"server", name:"IT support and systems", items:[["Tier 1 & 2 technical support",1],["Hardware & software troubleshooting",1],["POS systems",1],["Microsoft 365 administration",1],["Windows environments",1],["IT asset inventory",1]] },
-        { icon:"network", name:"Networking fundamentals", items:[["Network & system troubleshooting",1],["Network connectivity support",1],["CCNA 200-301 (in training)",0]] },
-        { icon:"shield-check", name:"Cybersecurity learning path", items:[["User provisioning",1],["Cybersecurity fundamentals",0]] },
-        { icon:"code", name:"Development and databases", items:[["HTML",1],["CSS",1],["JavaScript",1],["Python",1],["Java",1],["SQL",1],["Advanced Excel",1],["Power BI & data analysis",1]] },
+        { icon:"server", name:"IT support and systems", items:[["Tier 1 technical support",1],["Hardware & software troubleshooting",1],["POS systems",1],["Microsoft 365 administration",1],["Windows environments",1],["IT asset inventory",1]] },
+        { icon:"network", name:"Networking fundamentals", items:[["Network & system troubleshooting",1],["Network connectivity support",1]] },
+        { icon:"code", name:"Development and databases", items:[["HTML",1],["CSS",1],["Python",1],["SQL",1],["Advanced Excel",1],["Power BI & data analysis",1]] },
         { icon:"pen-tool", name:"UI/UX and design tools", items:[["Figma",1],["UI/UX design",1],["Usability & accessibility",1],["Interface development",1]] },
       ],
     },
     cred:{
       title:"Certifications", degreeLabel:"Education", degree:"Bachelor's in Information Technology", uni:"Prince Mohammad Bin Fahd University", grad:"2025",
       certs:[["ITIL 5 Foundation","PeopleCert"],["UI/UX and AI Bootcamp","Tuwaiq Academy"],["Advanced Excel Certificate","MIRAN"],["Power BI / Data Analysis Certificate","MIRAN"],["Tuwaiq Programming Challenge (Python)","Tuwaiq Academy"]],
-      trainingTitle:"Current training", trainingNote:"Training courses. The official CompTIA and Cisco certifications require passing their exams.",
+      trainingTitle:"Courses and training programs", trainingNote:"Training courses. The official CompTIA certifications require passing their exams.",
       status:{ done:"Course completed, Oct 2026", soon:"Starts 27 Nov 2026", active:"In progress since Nov 2026" },
-      training:[{ key:"netplus", name:"CompTIA Network+", by:"Abad Network for Training" },{ key:"ccna", name:"CCNA 200-301", by:"Abad Network for Training" }],
+      training:[{ key:"pentest", name:"PenTest+ training program", by:"Tuwaiq Academy (in person)", done:"Completed, Dec 2026" },{ key:"netplus", name:"CompTIA Network+", by:"Abad Network for Training" }],
     },
     contact:{
-      title:"Let's talk.", lead:"For IT support, help desk, or technical operations roles, reach me directly.",
+      title:"Let's talk.", lead:"For IT support, help desk, technical operations, or data security roles, reach me directly.",
       email:"Email", phone:"Phone", linkedin:"LinkedIn", location:"Location", loc:"Dhahran, Saudi Arabia", cvNote:"PDF, one page",
     },
-    footer:"© 2026 Moath Alnajem", footer2:"IT Support Specialist, Dhahran",
+    footer:"© 2026 Moath Alnajem", footer2:"IT Support & Data Security, Dhahran",
   },
 
   ar: {
     dir:"rtl", name:"معاذ الناجم", nameLines:["معاذ","الناجم"], skip:"انتقل إلى المحتوى", sep:"، ",
-    nav:{ about:"نبذة", journey:"المسيرة", work:"الأعمال", skills:"المهارات", credentials:"الشهادات", contact:"تواصل" },
+    nav:{ about:"نبذة", journey:"المسيرة", security:"الأمن السيبراني", work:"الأعمال", skills:"المهارات", credentials:"الشهادات", contact:"تواصل" },
     ui:{ menu:"فتح القائمة", close:"إغلاق القائمة", lang:"اللغة", copy:"نسخ", copied:"تم النسخ", cvSaved:"تم حفظ السيرة الذاتية", cvOpen:"التحميل غير متاح هنا. اضغط مرة أخرى لفتح ملف PDF.", prev:"الشاشة السابقة", next:"الشاشة التالية", enlarge:"تكبير", closeLb:"إغلاق", of:"من", scroll:"مرّر", visit:"زيارة الموقع", openProfile:"فتح الملف الشخصي" },
     hero:{
-      loc:"الظهران، المملكة العربية السعودية", title:"أخصائي دعم تقني",
-      quote:"أبني تقنية موثوقة اليوم، وأستكشف شبكات الغد وأمنه.",
-      work:"استكشف أعمالي", cv:"تحميل السيرة الذاتية", contact:"تواصل معي",
-      photoAlt:"معاذ الناجم، صورة مهنية", caption:"معاذ الناجم، الظهران",
+      loc:"الظهران، المملكة العربية السعودية", title:"الدعم التقني وأمن البيانات",
+      quote:"أحافظ على استقرار الأنظمة اليوم، وأتقدّم في مسار الشبكات والأمن السيبراني.",
+      work:"اطّلع على أعمالي", cv:"تحميل السيرة الذاتية", contact:"تواصل معي",
+      photoAlt:"صورة معاذ الناجم", caption:"معاذ الناجم، الظهران",
     },
     about:{
       title:"نبذة",
-      text:"أحرص على أن تعمل التقنية بكفاءة لمن يعتمدون عليها. أشخّص الأعطال، وأعيد الخدمة، وأوثّق كل حل. منذ 2022 دعمت أنظمة نقاط البيع وMicrosoft 365 ومحطات العمل والطابعات والشبكات. وخطوتي التالية هي التعمق في الشبكات والأمن اللذين سيقودان الغد.",
-      facts:[["المؤهل","بكالوريوس تقنية المعلومات، جامعة الأمير محمد بن فهد، 2025"],["المقر","الظهران، المملكة العربية السعودية"],["اللغات","العربية، الإنجليزية"],["في تقنية المعلومات منذ","أبريل 2022"]],
+      text:"أعمل في تقنية المعلومات منذ 2022. قدّمت الدعم لأنظمة نقاط البيع وMicrosoft 365 وأجهزة الحاسب والطابعات والشبكات. أعمل حاليًا أخصائي أمن بيانات، وأطوّر مهاراتي في الشبكات والأمن السيبراني.",
+      facts:[["المؤهل","بكالوريوس تقنية المعلومات، جامعة الأمير محمد بن فهد، 2025"],["المقر","الظهران، المملكة العربية السعودية"],["اللغات","العربية والإنجليزية"],["في تقنية المعلومات منذ","أبريل 2022"]],
     },
     journey:{
-      title:"المسيرة المهنية", lead:"أربع وظائف في تقنية المعلومات منذ 2022، من الدعم المباشر إلى إدارة Microsoft 365.",
+      title:"المسيرة المهنية", lead:"خبرتي منذ 2022 تشمل دعم المستخدمين وإدارة Microsoft 365 وأمن البيانات.",
       current:"الوظيفة الحالية",
       items:[
-        { key:"lamsat", role:"أخصائي دعم تقني", org:"مؤسسة لمسات العزيزية التجارية", place:"", when:"حاليًا", big:"الآن", now:true,
-          bullets:["دعم أنظمة نقاط البيع وتقديم الدعم الفني اليومي.","استكشاف أعطال الأجهزة والبرمجيات وإصلاحها.","دعم الاتصال بالشبكة وحل مشكلاته.","إدارة أنظمة المخزون وتنظيم البيانات باستخدام Excel.","إعداد التوثيق التشغيلي والتقارير."] },
+        { key:"lamsat", role:"أخصائي أمن البيانات", org:"مؤسسة لمسة العزيزية التجارية", place:"", when:"يوليو 2026 – حتى الآن", big:"الآن", now:true,
+          bullets:["أدير حسابات المستخدمين وأمنح كل دور الصلاحيات اللازمة فقط.","أؤمّن شبكة المتجر وأجهزته بتأمين Wi‑Fi وتطبيق سياسات كلمات المرور وتثبيت التحديثات وتصحيحات الأمان.","أنسخ بيانات المبيعات والمخزون احتياطيًا بانتظام وأختبر استعادتها.","أشخّص أعطال أجهزة نقاط البيع وبرامجها واتصالها بالشبكة وأحلّها، وأقدّم الدعم عن بُعد عبر AnyDesk."] },
         { key:"hayat", role:"فني دعم تقني", org:"مؤسسة حياة المدينة للمقاولات", place:"الخبر", when:"مايو 2022 – أبريل 2025", big:"2022–25",
-          bullets:["تقديم دعم المستوى الأول لأجهزة الحاسب والطباعة في المؤسسة لضمان استمرارية سير العمل.","حل مشكلات الأجهزة والبرمجيات للموظفين للحفاظ على إنتاجيتهم.","تنفيذ المهام التشغيلية الدورية، ومنها تهيئة حسابات المستخدمين وإدارة جرد الأصول التقنية."] },
-        { key:"se", role:"متدرب تقنية معلومات", org:"الشركة السعودية للكهرباء (SE)", place:"الدمام", when:"يونيو 2024 – أغسطس 2024", big:"2024",
-          bullets:["تشخيص أعطال أجهزة الحاسب والطابعات وحلها لضمان استمرار عمل المستخدمين.","تقديم الدعم المباشر للمستخدمين في الأجهزة والبرمجيات.","المساهمة في تجهيز 100 محطة عمل جديدة وفق المعايير التقنية."] },
+          bullets:["قدّمت دعم المستوى الأول لأجهزة الحاسب والطابعات.","حللت مشكلات الأجهزة والبرامج التي واجهت الموظفين.","هيّأت حسابات المستخدمين وأدرت جرد الأصول التقنية."] },
+        { key:"se", role:"متدرب تقنية معلومات", org:"السعودية للطاقة (الشركة السعودية للكهرباء سابقًا)", place:"الدمام", when:"يونيو 2024 – أغسطس 2024", big:"2024",
+          bullets:["شخّصت أعطال أجهزة الحاسب والطابعات وأصلحتها.","قدّمت للمستخدمين دعمًا مباشرًا في الأجهزة والبرامج.","ساهمت في تجهيز 100 محطة عمل جديدة وفق المعايير التقنية."] },
         { key:"qeraaty", role:"أخصائي تقنية معلومات", org:"مكتبة قراءاتي", place:"الخبر", when:"أبريل 2022 – ديسمبر 2023", big:"2022–23",
-          bullets:["تحسين سير عمل الدعم التقني وترتيب أولويات المهام اليومية، مما قلّل وقت الحل والتأثير على العمليات.","إدارة بيئة Microsoft 365 ودعمها لتعزيز التعاون بين الفريق واستقرار الخدمات السحابية.","الحفاظ على جاهزية البنية التقنية والأجهزة الملحقة عبر المراقبة والصيانة الاستباقية."] },
+          bullets:["نظّمت مهام الدعم اليومية حسب الأولوية، ما قلّل وقت حل الأعطال وأثرها على العمل.","أدرت بيئة Microsoft 365 ودعمت الفريق في استخدامها، وتابعت استقرار الخدمات السحابية.","راقبت البنية التقنية والأجهزة الملحقة وأجريت الصيانة الوقائية."] },
       ],
       vol:{ label:"العمل التطوعي", role:"متطوع", org:"مركز الملك عبدالعزيز الثقافي العالمي (إثراء)", place:"الظهران", when:"2018 – حتى الآن" },
     },
+    security:{
+      title:"الأمن السيبراني", lead:"أطبّق ضوابط الأمان على أنظمة المتجر في عملي، وأطوّر خبرتي في الأمن السيبراني بالتدريب.",
+      proven:"خبرة عملية أو تدريب مكتمل", learning:"قيد التعلّم أو ضمن الخطة",
+      groups:[
+        { icon:"shield-check", name:"في العمل", items:[["ضبط الوصول بأقل صلاحية",1],["أمان Wi‑Fi وسياسات كلمات المرور",1],["التحديثات وتصحيحات الأمان",1],["النسخ الاحتياطي واختبار الاستعادة",1]] },
+        { icon:"graduation-cap", name:"التدريب", items:[["برنامج PenTest+ في أكاديمية طويق (مكتمل)",1],["دورة Network+ (مكتملة)",1]] },
+        { icon:"target", name:"الخطوات القادمة", items:[["اختبار PenTest+",0]] },
+      ],
+    },
     work:{
-      title:"أعمال مختارة", lead:"تطبيق مشروع التخرج، ومتجران إلكترونيان قائمان، ومشروع برمجي أكاديمي.",
-      ic:{ kicker:"مشروع التخرج الجامعي", name:"Intern Connect",
-        desc:"تطبيق جوال يهدف إلى ربط طلاب الجامعات بفرص التدريب، ويتيح للشركات إدارة إعلانات التدريب والطلبات المقدمة عليها.",
-        mine:"تركّزت مساهمتي على تصميم UI/UX وتطوير الواجهات.",
-        tags:["تطبيق جوال","تصميم UI/UX","تطوير الواجهات"], note:"شاشات حقيقية من التطبيق، والأسماء والأرقام فيها بيانات توضيحية للنموذج الأولي.",
-        shots:[["شاشة الترحيب","نقطة البداية في التطبيق مع زر واحد للبدء."],["اختيار نوع المستخدم","يختار المستخدم الانضمام كمتدرب أو كشركة."],["لوحة المتدرب","يتابع المتدرب المقابلات القادمة ويصفّي طلباته حسب الحالة."],["تفاصيل فرصة التدريب","عرض كامل للفرصة يشمل المتطلبات والمسؤوليات وموعد التقديم."],["لوحة الشركة","تتابع الشركة الفرص والطلبات والمقابلات والتعيينات."],["تعديل الملف الشخصي","يدير المتدرب مهاراته وشهاداته ولغاته."],["الإعدادات","خيارات الحساب والإشعارات والمظهر والدعم."]] },
-      tag:{ kicker:"متجر إلكتروني على منصة سلة", name:"تاق بلس", logoAlt:"شعار تاق بلس", desc:"متجر إلكتروني لخدمات رقمية لحسابات التواصل الاجتماعي، مبني على منصة سلة. شمل عملي المتجر نفسه، وليس المنصة:",
-        did:["إعداد المتجر","تهيئة المتجر","تصنيفات المنتجات","المحتوى المرئي","محتوى المدونة"], screen:"مساهماتي" },
-      qer:{ kicker:"متجر إلكتروني على منصة سلة", name:"مكتبة قراءاتي", logoAlt:"شعار مكتبة قراءاتي", desc:"متجر إلكتروني لمكتبة قراءاتي، مكتبة ثقافية مرخصة، مبني على منصة سلة، يقدم الكتب وبرامج الأطفال والمخيمات الموسمية. شمل عملي في المتجر:",
-        did:["إعداد المتجر وتهيئته على سلة","تنظيم التصنيفات (البرامج، الخدمات، المخيمات)","إضافة المنتجات والبرامج وتحديثها"] },
-      java:{ kicker:"مشروع برمجي أكاديمي", name:"محاكي أنظمة التشغيل بلغة Java", desc:"مشروع بلغة Java يستكشف مفاهيم أنظمة التشغيل مثل جدولة العمليات وإدارة الموارد وإدارة الذاكرة.",
-        tags:["Java"], sched:"جدولة العمليات", mem:"إدارة الذاكرة", res:"إدارة الموارد", time:"الزمن", free:"متاح", held:"محجوز", req:"مطلوب",
-        note:"تصوير توضيحي للمفاهيم التي يغطيها المشروع، وليس مخرجات من المحاكي نفسه." },
+      title:"مختارات من أعمالي", lead:"مشروع تخرج، ومتجران إلكترونيان يعملان حاليًا.",
+      ic:{ kicker:"مشروع التخرج", name:"Intern Connect",
+        desc:"تطبيق جوال يساعد طلاب الجامعات في العثور على فرص تدريب، ويتيح للشركات نشر الفرص وإدارة طلبات التقديم.",
+        mine:"ساهمت في تصميم واجهات المستخدم وتجربة الاستخدام (UI/UX) وتطوير الواجهات.",
+        tags:["تطبيق جوال","تصميم UI/UX","تطوير الواجهات"], note:"الشاشات من التطبيق، والأسماء والأرقام فيها أمثلة من النموذج الأولي.",
+        shots:[["شاشة الترحيب","يبدأ المستخدم من هذه الشاشة بضغطة واحدة."],["اختيار نوع الحساب","يختار المستخدم التسجيل كمتدرب أو كشركة."],["لوحة المتدرب","يتابع المتدرب مقابلاته القادمة ويعرض طلباته حسب الحالة."],["تفاصيل فرصة التدريب","توضح الشاشة المتطلبات والمسؤوليات وموعد التقديم."],["لوحة الشركة","تتابع الشركة فرص التدريب والطلبات والمقابلات والتعيينات."],["تعديل الملف الشخصي","يحدّث المتدرب مهاراته وشهاداته ولغاته."],["الإعدادات","خيارات الحساب والإشعارات والمظهر والدعم."]] },
+      tag:{ kicker:"متجر إلكتروني على سلة", name:"تاق بلس", logoAlt:"شعار تاق بلس", desc:"متجر على سلة يقدّم خدمات رقمية لحسابات التواصل الاجتماعي. عملت على المتجر نفسه، لا على المنصة:",
+        did:["إعداد المتجر","ضبط إعدادات المتجر","تنظيم تصنيفات المنتجات","المحتوى المرئي","محتوى المدونة"], screen:"مساهماتي" },
+      qer:{ kicker:"متجر إلكتروني على سلة", name:"مكتبة قراءاتي", logoAlt:"شعار مكتبة قراءاتي", desc:"متجر مكتبة قراءاتي على سلة. المكتبة ثقافية مرخّصة، ويعرض متجرها الكتب وبرامج الأطفال والمخيمات الموسمية. عملي في المتجر:",
+        did:["إعداد المتجر وتهيئته على سلة","تنظيم أقسام البرامج والخدمات والمخيمات","إضافة المنتجات والبرامج وتحديثها"] },
     },
     skills:{
-      title:"المهارات", lead:"المهارات المثبتة مصدرها وظائفي وشهاداتي، وعلامة «أتعلّمها» توضح ما أعمل على تطويره حاليًا.",
-      proven:"مثبتة", learning:"أتعلّمها",
+      title:"المهارات", lead:"مهارات طبّقتها في العمل أو اكتسبتها من التدريب، وأخرى أعمل على تطويرها.",
+      proven:"مهارات مكتسبة", learning:"قيد التعلّم",
       groups:[
-        { icon:"server", name:"الدعم التقني والأنظمة", items:[["الدعم الفني من المستويين الأول والثاني",1],["استكشاف أعطال الأجهزة والبرمجيات",1],["أنظمة نقاط البيع",1],["إدارة Microsoft 365",1],["بيئات Windows",1],["جرد الأصول التقنية",1]] },
-        { icon:"network", name:"أساسيات الشبكات", items:[["استكشاف أعطال الشبكات والأنظمة",1],["دعم الاتصال بالشبكة",1],["CCNA 200-301 (قيد التدريب)",0]] },
-        { icon:"shield-check", name:"مسار تعلّم الأمن السيبراني", items:[["تهيئة حسابات المستخدمين",1],["أساسيات الأمن السيبراني",0]] },
-        { icon:"code", name:"البرمجة وقواعد البيانات", items:[["HTML",1],["CSS",1],["JavaScript",1],["Python",1],["Java",1],["SQL",1],["Excel المتقدم",1],["Power BI وتحليل البيانات",1]] },
-        { icon:"pen-tool", name:"تصميم UI/UX وأدواته", items:[["Figma",1],["تصميم UI/UX",1],["قابلية الاستخدام وإمكانية الوصول",1],["تطوير الواجهات",1]] },
+        { icon:"server", name:"الدعم التقني والأنظمة", items:[["الدعم التقني من المستوى الأول",1],["تشخيص أعطال الأجهزة والبرامج وحلّها",1],["أنظمة نقاط البيع",1],["إدارة Microsoft 365",1],["بيئات Windows",1],["جرد الأصول التقنية",1]] },
+        { icon:"network", name:"أساسيات الشبكات", items:[["تشخيص أعطال الشبكات والأنظمة",1],["حل مشكلات الاتصال بالشبكة",1]] },
+        { icon:"code", name:"البرمجة وتحليل البيانات", items:[["HTML",1],["CSS",1],["Python",1],["SQL",1],["Excel المتقدم",1],["Power BI وتحليل البيانات",1]] },
+        { icon:"pen-tool", name:"تصميم الواجهات وتجربة المستخدم", items:[["Figma",1],["تصميم UI/UX",1],["سهولة الاستخدام وإمكانية الوصول",1],["تطوير الواجهات",1]] },
       ],
     },
     cred:{
       title:"الشهادات", degreeLabel:"التعليم", degree:"بكالوريوس تقنية المعلومات", uni:"جامعة الأمير محمد بن فهد", grad:"2025",
       certs:[["شهادة ITIL 5 Foundation","PeopleCert"],["معسكر UI/UX والذكاء الاصطناعي","أكاديمية طويق"],["شهادة Excel المتقدم","MIRAN"],["شهادة Power BI وتحليل البيانات","MIRAN"],["تحدي طويق البرمجي (Python)","أكاديمية طويق"]],
-      trainingTitle:"تدريب حالي", trainingNote:"دورات تدريبية، والشهادات الرسمية من CompTIA وCisco تتطلب اجتياز اختباراتها.",
-      status:{ done:"اكتملت الدورة، أكتوبر 2026", soon:"تبدأ 27 نوفمبر 2026", active:"جارية منذ نوفمبر 2026" },
-      training:[{ key:"netplus", name:"دورة CompTIA Network+", by:"معهد شبكة أباد للتدريب" },{ key:"ccna", name:"دورة CCNA 200-301", by:"معهد شبكة أباد للتدريب" }],
+      trainingTitle:"الدورات والبرامج التدريبية", trainingNote:"يتطلب الحصول على شهادات CompTIA اجتياز اختباراتها الرسمية.",
+      status:{ done:"اكتملت الدورة، أكتوبر 2026", soon:"تبدأ في 27 نوفمبر 2026", active:"قيد التدريب منذ نوفمبر 2026" },
+      training:[{ key:"pentest", name:"برنامج PenTest+ التدريبي", by:"أكاديمية طويق (حضوري)", done:"اكتمل، ديسمبر 2026" },{ key:"netplus", name:"دورة CompTIA Network+", by:"معهد شبكة أباد للتدريب" }],
     },
     contact:{
-      title:"لنتحدث.", lead:"للتواصل بخصوص وظائف الدعم التقني أو مكتب المساعدة أو العمليات التقنية.",
-      email:"البريد الإلكتروني", phone:"الجوال", linkedin:"لينكدإن", location:"الموقع", loc:"الظهران، المملكة العربية السعودية", cvNote:"ملف PDF، صفحة واحدة",
+      title:"تواصل معي", lead:"أرحّب بالتواصل بشأن الفرص في الدعم التقني ومكتب الخدمة والعمليات التقنية وأمن البيانات.",
+      email:"البريد الإلكتروني", phone:"الجوال", linkedin:"لينكدإن", location:"الموقع", loc:"الظهران، المملكة العربية السعودية", cvNote:"ملف PDF من صفحة واحدة",
     },
-    footer:"© 2026 معاذ الناجم", footer2:"أخصائي دعم تقني، الظهران",
+    footer:"© 2026 معاذ الناجم", footer2:"الدعم التقني وأمن البيانات، الظهران",
   },
 };
-const NAV = ["about","journey","work","skills","credentials","contact"];
+const NAV = ["about","journey","security","work","skills","credentials","contact"];
 
 /* ---------- small components ---------- */
 function Icon({ name, fallback, size=18, sw=1.6, className="" }){
@@ -849,23 +859,23 @@ function Work({ t, rtl, lang }){
             <img src=${QERAATY_LOGO} alt=${w.qer.logoAlt} width="536" height="422" loading="lazy" decoding="async" />
           </div>
         </${StoreCase}>
-        <${JavaCase} d=${w.java} />
       </div>
     </section>`;
 }
 
-/* ---------- skills interface ---------- */
-function Skills({ t }){
-  const s = t.skills;
+/* ---------- skills interface (also used for the security section) ---------- */
+function Security({ t }){ return html`<${Skills} t=${t} data=${t.security} id="security" />`; }
+function Skills({ t, data, id="skills" }){
+  const s = data || t.skills;
   return html`
-    <section id="skills" className="sec" aria-labelledby="skills-h">
+    <section id=${id} className="sec" aria-labelledby=${id + "-h"}>
       <div className="wrap">
         <${Rv} className="sec-head">
-          <h2 id="skills-h" className="h2">${s.title}</h2>
+          <h2 id=${id + "-h"} className="h2">${s.title}</h2>
           <p className="lead">${s.lead}</p>
           <p className="legend2"><span><i className="dp"></i>${s.proven}</span><span><i className="dl"></i>${s.learning}</span></p>
         </${Rv}>
-        <div className="mods">
+        <div className=${"mods n" + s.groups.length}>
           ${s.groups.map((g, gi) => {
             const pv = g.items.filter(x => x[1]).length;
             return html`
@@ -889,8 +899,8 @@ function Skills({ t }){
     </section>`;
 }
 
-/* Training status follows the calendar: CCNA switches from "starts" to "in progress" on its start date. */
-const TRAINING = { netplus:{ completed:"2026-10-28" }, ccna:{ starts:"2026-11-27" } };
+/* Training status follows the calendar. */
+const TRAINING = { pentest:{ completed:"2026-12-03" }, netplus:{ completed:"2026-10-28" }, ccna:{ starts:"2026-11-27" } };
 function trainingStatus(key){
   const tr = TRAINING[key] || {};
   if (tr.completed) return "done";
@@ -924,7 +934,7 @@ function Credentials({ t }){
               return html`
                 <${Rv} as="li" key=${x.key} delay=${i * .04}>
                   <span className="c-n">${x.name}</span>
-                  <span className="t-meta"><span className="c-by">${x.by}</span><span className=${"t-st " + st}>${c.status[st]}</span></span>
+                  <span className="t-meta"><span className="c-by">${x.by}</span><span className=${"t-st " + st}>${x.done || c.status[st]}</span></span>
                 </${Rv}>`;
             })}
           </ul>
@@ -999,6 +1009,7 @@ function App(){
         <${Hero} t=${t} lang=${lang} dl=${dl} toast=${toast} />
         <${About} t=${t} />
         <${Journey} t=${t} />
+        <${Security} t=${t} />
         <${Work} t=${t} rtl=${rtl} lang=${lang} />
         <${Skills} t=${t} />
         <${Credentials} t=${t} />

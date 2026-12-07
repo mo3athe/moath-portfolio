@@ -431,3 +431,6 @@ html.swap main{animation:swap .55s var(--ease)}
   .in-1,.in-2,.in-3,.in-4,.in-p{opacity:1}
   .playhead{display:none}
 }
+
+/* 4-card grid (skills after moving security out) */
+@media (min-width:760px){.mods.n4 .mod{grid-column:span 3}}
